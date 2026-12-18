@@ -1,0 +1,17 @@
+{
+  "name": "hr-employee-nda-ip-noncompete",
+  "displayName": "Thỏa thuận bảo mật thông tin (NDA) và quyền sở hữu trí tuệ nhân sự",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-employee-nda-ip-noncompete",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thỏa thuận bảo mật thông tin (NDA) và quyền sở hữu trí tuệ nhân sự - Thỏa thuận bảo mật thông tin (NDA) | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-employee-nda-ip-noncompete cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-employee-nda-ip-noncompete"
+  ]
+}
